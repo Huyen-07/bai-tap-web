@@ -1,0 +1,96 @@
+*{
+	margin:auto;
+}
+body {
+  font-family: "Times New Roman", Times, serif;
+  background-color:#F28DDC;
+  margin: 0;
+  padding: 20px;
+  color: #111111;
+}
+.phieu-dk {
+  width: 680px;
+  margin: 0 auto;
+}
+
+.chu-de {
+  font-size: 16px;
+  margin: 0 0 18px;
+}
+
+.phieu-dk h1 {
+  text-align: center;
+  font-size: 26px;
+  font-weight: bold;
+  margin: 0 0 22px;
+  letter-spacing: 0.5px;
+}
+.bang-form {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.bang-form td {
+  padding: 5px 6px;
+  vertical-align: middle;
+  font-size: 15px;
+}
+.bang-form td.nhan {
+  width: 150px;
+  text-align: right;
+  padding-right: 10px;
+}
+
+.bang-form td.nhan-tren {
+  width: 150px;
+  text-align: right;
+  vertical-align: top;
+  padding-top: 7px;
+  padding-right: 10px;
+}
+.o-nhap-nho {
+  width: 75px;
+  padding: 3px 5px;
+  border: 1px solid #888;
+}
+.o-nhap-dai {
+  width: 280px;
+  padding: 3px 5px;
+  border: 1px solid #888;
+}
+.o-nhap-rat-dai {
+  width: 390px;
+  padding: 3px 5px;
+  border: 1px solid #888;
+}
+.bat-buoc {
+  margin-left: 4px;
+  font-size: 14px;
+}
+.nhom-checkbox label {
+  display: block;
+  margin-bottom: 3px;
+}
+
+.bang-form select {
+  padding: 3px 6px;
+  font-size: 14px;
+}
+.bang-form textarea {
+  width: 350px;
+  height: 95px;
+  padding: 5px;
+  border: 1px solid #888;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  resize: both;
+}
+.nut-bam {
+  padding-top: 8px;
+}
+.nut-bam button {
+  padding: 4px 16px;
+  font-size: 14px;
+  margin-right: 8px;
+  cursor: pointer;
+}
